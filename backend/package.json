@@ -1,0 +1,31 @@
+{
+  "name": "aquaplant-backend",
+  "version": "1.0.0",
+  "description": "Aquaplant smart garden monitoring system backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:live": "node server.js",
+    "start:quiet": "node server.js --no-live",
+    "dev": "nodemon server.js",
+    "dev:quiet": "nodemon server.js --no-live",
+    "demo": "node demo-live-console.js",
+    "test-connection": "node check-connection.js",
+    "check-memory": "node check-memory.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [
+    "aquaplant",
+    "smart-garden",
+    "iot",
+    "esp32"
+  ],
+  "author": "",
+  "license": "MIT"
+}
